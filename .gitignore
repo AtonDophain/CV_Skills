@@ -1,0 +1,16 @@
+# === 1. 敏感信息与环境变量（极其重要） ===
+.env
+.env.*
+*.key
+*.pem
+secrets.json
+config.local.*
+
+# === 2. Python 缓存与虚拟环境 ===
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.pytest_cache/
